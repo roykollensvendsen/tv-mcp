@@ -25,7 +25,7 @@ dev = ["pytest>=8", "pytest-cov>=5", "ruff>=0.13", "mypy>=1.11"]
 chromecast = ["pychromecast==14.1.1"]
 youtube = [
     "pyytlounge==3.6.0",
-    "yt-dlp==2026.10.26",
+    "yt-dlp==2026.11.23",
 ]
 
 # Only for working on tv-mcp, never published with it, so it may point at a commit:
